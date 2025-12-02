@@ -1,0 +1,15 @@
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\bin\Debug\net9.0-windows\KT4form.exe
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\bin\Debug\net9.0-windows\KT4form.deps.json
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\bin\Debug\net9.0-windows\KT4form.runtimeconfig.json
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\bin\Debug\net9.0-windows\KT4form.dll
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\bin\Debug\net9.0-windows\KT4form.pdb
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\KT4form.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\KT4form.AssemblyInfoInputs.cache
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\KT4form.AssemblyInfo.cs
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\KT4form.csproj.CoreCompileInputs.cache
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\KT4form.sourcelink.json
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\KT4form.dll
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\refint\KT4form.dll
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\KT4form.pdb
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\KT4form.genruntimeconfig.cache
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ4\KT4form\obj\Debug\net9.0-windows\ref\KT4form.dll
